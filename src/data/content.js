@@ -389,7 +389,7 @@ export const projects = [
       'The team compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images',
       'It measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
       'Paired bootstrap intervals showed no clear ranking between SegFormer and PIDNet',
-      'DDRNet was fastest at comparable accuracy (within 1.4 mIoU points), so the team concluded it is the best candidate for autonomous-driving deployment',
+      'The team concluded that DDRNet-23, the fastest at comparable accuracy, suits deployment in autonomous driving',
     ],
   },
   {
