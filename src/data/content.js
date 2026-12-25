@@ -379,7 +379,7 @@ export const PROJECT_TAGS = ['Robotics', 'Computer Vision', 'ML & Data Science']
 export const projects = [
   {
     title: 'Road-Scene Semantic Segmentation: SegFormer vs PIDNet vs DDRNet',
-    duration: 'ROB 535, UMich · Fall 2026',
+    duration: 'ROB 535, UMich · Sep 2026 – Dec 2026',
     tag: 'Computer Vision',
     art: 'roadseg',
     metric: { value: '80.9%', label: 'mIoU, pretrained PIDNet-L' },
@@ -393,7 +393,7 @@ export const projects = [
   },
   {
     title: 'Vision-Guided Robot Arm Manipulation (Armlab)',
-    duration: 'ROB 550, UMich · Fall 2026',
+    duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'armlab',
     metric: { value: '4.4 mm', label: 'mean block position error' },
@@ -408,7 +408,7 @@ export const projects = [
   },
   {
     title: 'Autonomous Mobile Robot Navigation (Botlab)',
-    duration: 'ROB 550, UMich · Fall 2026',
+    duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'botlab',
     metric: { value: '1,000', label: 'of 1,200 competition points' },
