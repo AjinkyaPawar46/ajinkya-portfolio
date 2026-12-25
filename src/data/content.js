@@ -24,9 +24,9 @@ export const heroMedia = {
 
 export const researchInterests = [
   'Autonomous Driving',
+  'Computer Vision',
   'Learning-Based Control',
   'Motion Planning',
-  'Computer Vision',
   'Deep Learning',
   'Aerial Robotics',
 ];
