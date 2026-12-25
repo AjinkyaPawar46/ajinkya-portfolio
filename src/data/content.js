@@ -481,7 +481,7 @@ export const projects = [
 export const skills = {
   languages: ['Python', 'C++', 'C', 'CUDA', 'MATLAB', 'Java', 'JavaScript', 'LaTeX', 'HTML', 'JSON', '8085 Assembly'],
   packages: ['PyTorch', 'TensorRT', 'OpenCV', 'CasADi', 'Keras', 'Numpy', 'SciPy', 'Pandas', 'PyGame'],
-  frameworks: ['ROS', 'CARLA', 'Gazebo', 'Isaac Gym', 'mavros', 'Pixhawk', 'GitHub', 'Django', 'Angular'],
+  frameworks: ['ROS', 'ROS 2', 'CARLA', 'Gazebo', 'Isaac Gym', 'mavros', 'Pixhawk', 'GitHub', 'Django', 'Angular'],
   humanLanguages: ['English', 'Hindi', 'Marathi', 'Sanskrit'],
 };
 
