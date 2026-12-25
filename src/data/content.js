@@ -385,10 +385,10 @@ export const projects = [
     metric: { value: '80.9%', label: 'mIoU, pretrained PIDNet-L' },
     tech: ['PyTorch', 'SegFormer', 'PIDNet', 'DDRNet', 'Cityscapes'],
     bullets: [
-      'Compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images in a team of four',
-      'Measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
-      'Used paired bootstrap intervals to show the data does not clearly rank SegFormer against PIDNet',
-      'Analyzed instance-level IoU, boundary accuracy, class confusions and latency trade-offs',
+      'Led the team of four, delegating tasks and presenting the project poster',
+      'The team compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images',
+      'It measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
+      'Paired bootstrap intervals showed no clear ranking between SegFormer and PIDNet',
     ],
   },
   {
