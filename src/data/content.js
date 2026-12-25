@@ -389,10 +389,11 @@ export const projects = [
       'The team compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images',
       'It measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
       'Paired bootstrap intervals showed no clear ranking between SegFormer and PIDNet',
+      'DDRNet was fastest at comparable accuracy (within 1.4 mIoU points), so the team concluded it is the best candidate for autonomous-driving deployment',
     ],
   },
   {
-    title: 'Vision-Guided Robot Arm Manipulation (Armlab)',
+    title: 'Vision-Guided Robot Arm Manipulation',
     duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'armlab',
@@ -407,7 +408,7 @@ export const projects = [
     ],
   },
   {
-    title: 'Autonomous Mobile Robot Navigation (Botlab)',
+    title: 'Autonomous Mobile Robot Navigation',
     duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'botlab',
