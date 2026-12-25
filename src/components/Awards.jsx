@@ -35,7 +35,7 @@ export function Awards() {
         ))}
       </div>
 
-      <dl className="mt-5 grid sm:grid-cols-3 gap-5">
+      <dl className="mt-5 grid sm:grid-cols-2 gap-5">
         {rest.map((a) => (
           <div
             key={a.title}
