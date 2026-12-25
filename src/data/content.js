@@ -58,6 +58,11 @@ export const achievements = [
     detail: 'For pioneering self-driving research & development in electric race-cars',
     featured: true,
   },
+  {
+    title: 'University of Michigan GPA',
+    stat: '4.0/4.0',
+    detail: 'M.S. Robotics, with an A+ in Self-Driving Cars',
+  },
   { title: 'JEE Mains', stat: '99.44%-ile', detail: '1M+ candidates' },
   { title: 'JEE Advanced', stat: '98.07%-ile', detail: '150k candidates' },
   {
@@ -373,31 +378,46 @@ export const PROJECT_TAGS = ['Robotics', 'Computer Vision', 'ML & Data Science']
 // out large on the card.
 export const projects = [
   {
+    title: 'Road-Scene Semantic Segmentation: SegFormer vs PIDNet vs DDRNet',
+    duration: 'ROB 535, UMich · Sep 2026 – Dec 2026',
+    tag: 'Computer Vision',
+    art: 'roadseg',
+    metric: { value: '80.9%', label: 'mIoU, pretrained PIDNet-L' },
+    tech: ['PyTorch', 'SegFormer', 'PIDNet', 'DDRNet', 'Cityscapes'],
+    bullets: [
+      'Compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images in a team of four',
+      'Measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
+      'Used paired bootstrap intervals to show the data does not clearly rank SegFormer against PIDNet',
+      'Analyzed instance-level IoU, boundary accuracy, class confusions and latency trade-offs',
+    ],
+  },
+  {
     title: 'Vision-Guided Robot Arm Manipulation (Armlab)',
-    duration: 'ROB 550, UMich · Sep 2026 – Present',
+    duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'armlab',
-    metric: { value: '6-DOF', label: 'Lite 6 pick-and-place' },
-    tech: ['OpenCV', 'AprilTags', 'solvePnP', 'Kinematics', 'Gauss-Newton IK'],
+    metric: { value: '4.4 mm', label: 'mean block position error' },
+    tech: ['RealSense L515', 'OpenCV', 'AprilTags', 'solvePnP', 'Inverse kinematics'],
     bullets: [
-      'Developed the block detector: tag-homography top-down warp, plane-fit depth flattening and height thresholding',
-      'Extracted block centroids (image moments), orientation (minAreaRect) and HSV color and size labels from contours',
-      'Calibrated extrinsics from AprilTags (solvePnP) and mapped pixel plus depth to world coordinates for pick locations',
-      'Implemented Lite 6 forward kinematics (DH, product of exponentials) and geometric plus damped Gauss-Newton IK',
-      'Integrated detection and inverse kinematics into a click-to-pick-and-place state machine on the 6-DOF arm',
+      'Developed a height-based RGB-D block detector that found 50 of 52 test blocks with no false positives',
+      'Calibrated camera extrinsics from four AprilTags and mapped pixel plus depth to world coordinates',
+      'Implemented Lite 6 forward kinematics (DH, product of exponentials) and closed-form plus damped least-squares IK',
+      'Integrated detection and inverse kinematics into a pick-and-place state machine on the 6-DOF arm',
+      'Team of three placed 3rd in the morning section with 2,244 points, running every event autonomously',
     ],
   },
   {
     title: 'Autonomous Mobile Robot Navigation (Botlab)',
-    duration: 'ROB 550, UMich · Sep 2026 – Present',
+    duration: 'ROB 550, UMich · Sep 2026 – Dec 2026',
     tag: 'Robotics',
     art: 'botlab',
-    metric: { value: 'SLAM', label: 'mapping + localization' },
-    tech: ['SLAM', 'Particle filter', 'A*', 'AprilTags', 'PID'],
+    metric: { value: '1,000', label: 'of 1,200 competition points' },
+    tech: ['ROS 2', 'SLAM', 'Particle filter', 'A*', 'AprilTags'],
     bullets: [
       'Built LiDAR occupancy-grid mapping (deskewing, Bresenham, log-odds) and particle-filter localization for SLAM',
-      'Calibrated the MBot camera for rectified-image AprilTag detection and implemented A* planning for maze navigation',
-      'Tuned PID velocity control, implemented gyrodometry and wrote a rotate-translate-rotate path-tracking controller',
+      'Calibrated the MBot camera for AprilTag detection and implemented A* planning for maze navigation',
+      'Tuned feedforward + PD wheel velocity control (35% shorter rise time), gyrodometry and a rotate-translate-rotate controller',
+      'Team of four earned full marks in mapping and patrol, then stacked two crates with a custom forklift',
     ],
   },
   {
@@ -461,7 +481,7 @@ export const projects = [
 export const skills = {
   languages: ['Python', 'C++', 'C', 'CUDA', 'MATLAB', 'Java', 'JavaScript', 'LaTeX', 'HTML', 'JSON', '8085 Assembly'],
   packages: ['PyTorch', 'TensorRT', 'OpenCV', 'CasADi', 'Keras', 'Numpy', 'SciPy', 'Pandas', 'PyGame'],
-  frameworks: ['ROS', 'CARLA', 'Gazebo', 'Isaac Gym', 'mavros', 'Pixhawk', 'GitHub', 'Django', 'Angular'],
+  frameworks: ['ROS', 'ROS 2', 'CARLA', 'Gazebo', 'Isaac Gym', 'mavros', 'Pixhawk', 'GitHub', 'Django', 'Angular'],
   humanLanguages: ['English', 'Hindi', 'Marathi', 'Sanskrit'],
 };
 
@@ -479,7 +499,7 @@ export const positionsOfResponsibility = [
 ];
 
 export const courses = {
-  robotics: ['Robotics', 'Motion Planning and Coordination of Autonomous Vehicles', 'Microprocessors & Automatic Controls'],
+  robotics: ['Self-Driving Cars', 'Robotic Systems Lab', 'Robotics', 'Motion Planning and Coordination of Autonomous Vehicles', 'Microprocessors & Automatic Controls'],
   mlAndCv: [
     'Introduction to Machine Learning',
     'Machine Learning - Principles & Techniques',
@@ -490,7 +510,7 @@ export const courses = {
     'Programming for Data Science',
     'Computer Programming and Utilization',
   ],
-  math: ['Optimization', 'Numerical Methods', 'Linear Algebra', 'Calculus'],
+  math: ['Mathematics for Robotics', 'Optimization', 'Numerical Methods', 'Linear Algebra', 'Calculus'],
 };
 
 export const extracurricular = [
@@ -511,10 +531,10 @@ export const timeline = [
     period: '2026 – 2028',
     title: 'M.S. in Robotics',
     org: 'University of Michigan, Ann Arbor',
-    badge: 'Current',
+    badge: 'GPA 4.0 / 4.0',
     kind: 'education',
     tone: 'gold',
-    note: 'Coursework in Self Driving Cars, Mathematics for Robotics and Robotic Systems Lab (ROB 550) - building vision-guided manipulation and SLAM-based navigation stacks.',
+    note: 'A+ in Self-Driving Cars (ROB 535). Coursework also includes Mathematics for Robotics and Robotic Systems Lab (ROB 550) - building vision-guided manipulation and SLAM-based navigation stacks.',
   },
   {
     period: 'Aug 2025 – May 2026',

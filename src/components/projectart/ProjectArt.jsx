@@ -281,7 +281,38 @@ function BotlabArt() {
   );
 }
 
+function RoadSegArt() {
+  // A road scene reduced to class regions: each flat shape is one label of a
+  // segmentation mask (sky, buildings, road, lane, vehicle, person).
+  return (
+    <svg {...common}>
+      <rect width="400" height="250" fill="#0b0d11" />
+      {/* buildings */}
+      <g fill="#71717a" fillOpacity="0.22" stroke="#71717a" strokeWidth="1">
+        <path d="M 0 132 V 52 H 58 V 78 H 104 V 100 H 150 V 132 Z" />
+        <path d="M 250 132 V 96 H 292 V 58 H 346 V 80 H 400 V 132 Z" />
+      </g>
+      {/* road */}
+      <path d="M 158 132 H 242 L 400 232 V 250 H 0 V 232 Z" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="1.2" />
+      {/* lane markings */}
+      <g fill="#e4e4e7" opacity="0.55">
+        <path d="M 199 142 h 2 l 1 14 h -4 z" />
+        <path d="M 197 170 h 6 l 2 22 h -10 z" />
+        <path d="M 193 210 h 14 l 4 34 h -22 z" />
+      </g>
+      {/* vehicle mask */}
+      <path d="M 232 178 v -18 l 12 -20 h 46 l 14 20 v 18 z" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.4" />
+      {/* person mask */}
+      <g fill="#f59e0b" fillOpacity="0.3" stroke="#f59e0b" strokeWidth="1.3">
+        <circle cx="92" cy="138" r="9" />
+        <path d="M 80 188 v -28 a 12 12 0 0 1 24 0 v 28 z" />
+      </g>
+    </svg>
+  );
+}
+
 const ART = {
+  roadseg: RoadSegArt,
   armlab: ArmlabArt,
   botlab: BotlabArt,
   startrack: StarTrackArt,
