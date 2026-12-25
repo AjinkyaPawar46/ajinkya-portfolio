@@ -385,7 +385,7 @@ export const projects = [
     metric: { value: '80.9%', label: 'mIoU, pretrained PIDNet-L' },
     tech: ['PyTorch', 'SegFormer', 'PIDNet', 'DDRNet', 'Cityscapes'],
     bullets: [
-      'Led a team of four, delegating tasks and presenting the project poster',
+      'Led the team, delegating tasks and presenting the project poster',
       'The team compared pretrained SegFormer, PIDNet and DDRNet on 500 Cityscapes validation images',
       'It measured 80.8%, 80.9% and 79.5% mIoU, within 0.2 points of the published figures',
       'Paired bootstrap intervals showed no clear ranking between SegFormer and PIDNet',
@@ -404,7 +404,7 @@ export const projects = [
       'Calibrated camera extrinsics from four AprilTags and mapped pixel plus depth to world coordinates',
       'Implemented Lite 6 forward kinematics (DH, product of exponentials) and closed-form plus damped least-squares IK',
       'Integrated detection and inverse kinematics into a pick-and-place state machine on the 6-DOF arm',
-      'Team of three placed 3rd in the morning section with 2,244 points, running every event autonomously',
+      'The team placed 3rd in the morning section with 2,244 points, running every event autonomously',
     ],
   },
   {
@@ -418,7 +418,7 @@ export const projects = [
       'Built LiDAR occupancy-grid mapping (deskewing, Bresenham, log-odds) and particle-filter localization for SLAM',
       'Calibrated the MBot camera for AprilTag detection and implemented A* planning for maze navigation',
       'Tuned feedforward + PD wheel velocity control (35% shorter rise time), gyrodometry and a rotate-translate-rotate controller',
-      'Team of four earned full marks in mapping and patrol, then stacked two crates with a custom forklift',
+      'The team earned full marks in mapping and patrol, then stacked two crates with a custom forklift',
     ],
   },
   {
